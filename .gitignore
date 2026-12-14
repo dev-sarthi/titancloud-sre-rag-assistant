@@ -1,0 +1,10 @@
+.env
+*.pdf
+data/*
+!data/README.md
+chroma_db/
+__pycache__/
+.pytest_cache/
+.venv/
+*.sqlite3
+*.log
