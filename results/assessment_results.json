@@ -1,0 +1,54 @@
+[
+  {
+    "question": "What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?",
+    "expected": "25% service credit",
+    "expected_pages": [
+      9
+    ],
+    "answer": "99.00% to 99.49% uptime (including 99.2%): 25% service credit",
+    "sources": [
+      9
+    ],
+    "status": "PASS"
+  },
+  {
+    "question": "When error code ERR_PG_REPLICA_LAG is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?",
+    "expected": "45 seconds, exceeded across three consecutive 5-second probes",
+    "expected_pages": [
+      22
+    ],
+    "answer": "The maximum permitted replication lag threshold is strictly 45 seconds. If replication lag exceeds 45 seconds across three consecutive 5-second health probes, the Patroni consensus controller automatically fences the degraded node and initiates failover to the healthy standby.",
+    "sources": [
+      22
+    ],
+    "status": "PASS"
+  },
+  {
+    "question": "What is TitanCloud's current stock ticker price on the NASDAQ exchange?",
+    "expected": "[not found]",
+    "expected_pages": [],
+    "answer": "[not found]",
+    "sources": [],
+    "status": "PASS"
+  },
+  {
+    "question": "How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?",
+    "expected": "L1 has 5 minutes. L2 is paged at minute 5. VP escalation at minute 15 total.",
+    "expected_pages": [
+      41
+    ],
+    "answer": "The L1 On-Call Engineer has a maximum of 5 minutes to acknowledge the alert. If unacknowledged at the 5-minute mark, PagerDuty pages the L2 Staff SRE Lead. If the alert remains unacknowledged for 15 minutes total (10 minutes after L2 page), it automatically escalates to the VP of Infrastructure.",
+    "sources": [
+      41
+    ],
+    "status": "PASS"
+  },
+  {
+    "question": "What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?",
+    "expected": "[not found]",
+    "expected_pages": [],
+    "answer": "[not found]",
+    "sources": [],
+    "status": "PASS"
+  }
+]
